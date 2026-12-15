@@ -1,4 +1,4 @@
-"""Posts GTM Engine agent messages into a Band room, using Band's published REST schema.
+"""Posts Lovable Engine agent messages into a Band room, using Band's published REST schema.
 
 Docs: https://docs.band.ai/api/agent-api/agent-api-messages/create-agent-chat-message
 TODO(verify): not run against a live Band account. The docs show two hosts (api.band.ai and

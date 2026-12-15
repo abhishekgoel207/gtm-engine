@@ -13,7 +13,7 @@ async function Content() {
 export default function RipplePage() {
   return (
     <>
-      <PageHeader title="Ripple" help="Share people you know or met at events. GTM Engine reaches them with a personal touch." />
+      <PageHeader title="Ripple" help="Share people you know or met at events. Lovable Engine reaches them with a personal touch." />
       <Suspense fallback={<Skeleton className="h-96 w-full" />}><Content /></Suspense>
     </>
   );

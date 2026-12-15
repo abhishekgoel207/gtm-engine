@@ -1,4 +1,4 @@
-# GTM Engine: business case
+# Lovable Engine: business case
 
 ## Problem
 Sales reps at small B2B companies research buyers, write outreach and update a CRM in separate tools. Much of that work happens between meetings, on a phone. AI tools can write more messages, but reps can't easily check their facts or control what is sent.

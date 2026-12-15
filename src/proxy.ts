@@ -23,7 +23,7 @@ export function proxy(request: NextRequest) {
   if (!passwordMatches(request.headers.get("authorization"), password)) {
     return new NextResponse("Password needed.", {
       status: 401,
-      headers: { "WWW-Authenticate": 'Basic realm="GTM Engine", charset="UTF-8"', "Cache-Control": "no-store" },
+      headers: { "WWW-Authenticate": 'Basic realm="Lovable Engine", charset="UTF-8"', "Cache-Control": "no-store" },
     });
   }
   // Browsers resend the password automatically, so other sites must not be able to use it.

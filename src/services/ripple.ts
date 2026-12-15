@@ -89,7 +89,7 @@ function seniorityOf(title: string): string {
   return "manager";
 }
 
-/** Matches the person across everything GTM Engine already knows. */
+/** Matches the person across everything Lovable Engine already knows. */
 export function findPerson(contact: RippleContact): Person | undefined {
   const domains = new Map(list("companies").map((c) => [c.id, c.domain]));
   return list("people").find((p) => findRipple({ name: p.name, email: p.email, domain: domains.get(p.companyId ?? "") }, [contact]));

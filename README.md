@@ -1,4 +1,4 @@
-# GTM Engine
+# Lovable Engine
 
 A phone-first sales tool. A rep describes a product, approves an ideal customer, gets cited buyers, approves every message, and tracks the pipeline.
 Nothing is sent without the rep's approval, and every fact shown has a source.

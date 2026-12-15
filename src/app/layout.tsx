@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GTM Engine",
+  title: "Lovable Engine",
   description: "Find buyers, approve messages and track your pipeline.",
 };
 

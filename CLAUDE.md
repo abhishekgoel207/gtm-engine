@@ -1,4 +1,4 @@
-# AI GTM Engine: rules for Claude Code
+# AI Lovable Engine: rules for Claude Code
 
 ## What we are building
 A phone-first sales tool. A rep describes their product, approves an ideal-customer

@@ -10,7 +10,7 @@ export function AppName() {
         <circle cx="6" cy="25" r="3" fill="var(--s2)" />
         <circle cx="16" cy="16" r="5" fill="var(--foreground)" />
       </svg>
-      GTM Engine
+      Lovable Engine
     </Link>
   );
 }
